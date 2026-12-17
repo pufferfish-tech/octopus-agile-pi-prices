@@ -1,6 +1,11 @@
 # octopus-agile-pi-prices
 Display the upcoming prices on the Octopus Energy "Agile" tariff. 
 
+## Alternative Inky implementation
+
+For Pimoroni Inky pHAT users, [Matt Charlton’s V2 fork](https://github.com/mattcharlton/octopus-agile-pi-prices) offers a separate renderer with automatic graph scaling (including negative and high prices), a rolling half-hourly forecast, local caching and missing-data indicators. It has been tested on a Raspberry Pi Zero 2 W running Bookworm. See the [V2 installation and migration guide](https://github.com/mattcharlton/octopus-agile-pi-prices/blob/master/README-v2.md). The original project and Display-o-Tron instructions below remain unchanged.
+
+
 # What does it do? 
 Octopus is an energy provider in the uk. Agile is a package they provide with half hourly energy prices. https://octopus.energy/agile/
 Amazingly they offer an API to allow us nerds to code things. 
